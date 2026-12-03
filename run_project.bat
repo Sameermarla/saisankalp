@@ -13,8 +13,7 @@ node -v
 echo.
 echo Launching development server on http://localhost:5173 ...
 echo Admin credentials:
-echo   Username: sameer   Password: saisankalp@2025
-echo   Username: admin    Password: admin123
+echo   Username: saisankalp   Password: saisankalp@2023
 echo.
 npm run dev -- --host 0.0.0.0 --port 5173
 pause

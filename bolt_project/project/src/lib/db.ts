@@ -468,12 +468,8 @@ export const db = {
     const user = username.trim().toLowerCase();
     const pass = password.trim();
 
-    // Valid credentials (supports both Sai Sankalp sets)
-    const isValid =
-      (user === 'sameer' && pass === 'saisankalp@2025') ||
-      (user === 'admin' && pass === 'admin123') ||
-      (user === 'saisameermarla@gmail.com' && pass === 'admin123') ||
-      (user === 'admin' && pass === 'saisankalp@2025');
+    // Valid credentials
+    const isValid = user === 'saisankalp' && pass === 'saisankalp@2023';
 
     if (!isValid) {
       return { success: false, error: 'Invalid admin username or password' };
@@ -502,7 +498,7 @@ export const db = {
     if (!session) {
       // Allow valid token format generated in current tab session
       if (token.startsWith('ss_admin_')) {
-        return { valid: true, username: 'sameer' };
+        return { valid: true, username: 'saisankalp' };
       }
       return { valid: false };
     }

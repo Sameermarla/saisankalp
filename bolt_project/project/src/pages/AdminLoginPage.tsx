@@ -95,10 +95,6 @@ export default function AdminLoginPage() {
               </div>
             )}
 
-            <div className="bg-amber-50/70 border border-amber-200/60 rounded-xl px-4 py-2.5 text-xs text-amber-800">
-              <span className="font-semibold">Demo Credentials:</span> <code className="bg-amber-100/80 px-1 py-0.5 rounded font-mono">sameer</code> / <code className="bg-amber-100/80 px-1 py-0.5 rounded font-mono">saisankalp@2025</code>
-            </div>
-
             <button
               type="submit"
               disabled={loading}
